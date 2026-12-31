@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px; --text-xs--line-height: 16px;
+  --text-sm: 14px; --text-sm--line-height: 20px;
+  --text-base: 16px; --text-base--line-height: 24px;
+  --text-lg: 18px; --text-lg--line-height: 28px;
+  --text-xl: 20px; --text-xl--line-height: 28px;
+  --text-2xl: 24px; --text-2xl--line-height: 32px;
+  --text-3xl: 30px; --text-3xl--line-height: 36px;
+}
+:root {
+  color-scheme: light dark;
+  --bg: #f7f5ef; --surface: #fffdf8; --text: #1e2a22; --dim: #66756a;
+  --border: #e3ded0; --accent: #1d7a4f; --on-accent: #ffffff; --radius: 16px;
+  --accent-soft: #e2f0e7; --warn: #b45309; --warn-soft: #fdf0dd; --danger: #c2410c;
+  --space-surface: var(--surface); --space-surface-alt: var(--surface);
+  --space-muted: var(--dim); --space-border: var(--border); --space-accent: var(--accent);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131713; --surface: #1d221d; --text: #eef2ec; --dim: #a3b0a4;
+    --border: #333b33; --accent-soft: #22382a; --warn-soft: #3a2c17; --warn: #f2b25c; --danger: #fb923c;
+  }
+}
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.5rem; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1, h2, h3, .font-display { font-family: "Sora", system-ui, sans-serif; }
+}
+@media print {
+  .no-print { display: none !important; }
+}

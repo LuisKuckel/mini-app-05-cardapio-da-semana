@@ -1,0 +1,8 @@
+{
+  "description": "Complete weekly menu mini app demo with meal planning, recipes, shopping list, pantry and budget.",
+  "entry": "client/dist/index.html",
+  "name": "Demo Cardápio da Semana",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "demo-cardapio-da-semana"
+}
